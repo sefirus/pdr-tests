@@ -1,0 +1,16 @@
+# Python / local build output
+out/
+.venv/
+__pycache__/
+
+# Node
+node_modules/
+app/dist/
+
+# Generated in CI by scripts/export_web.py and scripts/build_rules.py
+app/public/data/questions.json
+app/public/data/img/
+app/public/data/rules.json
+app/public/data/rules-img/
+
+.DS_Store
